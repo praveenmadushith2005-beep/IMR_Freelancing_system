@@ -1,0 +1,124 @@
+
+/* =====================================
+   CLIENT DASHBOARD
+===================================== */
+
+.cl-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* PROJECT LIST */
+
+.cl-list-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 22px 10px;
+  border-bottom: 1px solid #DDE7D7;
+}
+
+.cl-list-row:last-child {
+  border-bottom: none;
+}
+
+.cl-list-row strong {
+  flex: 1;
+  color: #172512;
+  font-size: 14px;
+}
+
+.cl-list-row > span {
+  font-size: 13px;
+  color: #64705C;
+}
+
+/* PROJECT SKILLS */
+
+.cl-skill-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.cl-skill-option {
+  padding: 18px;
+  border: 1px solid #DDE7D7;
+  background: #F3F6EF;
+  border-radius: 14px;
+}
+
+.cl-skill-option:has(input:checked) {
+  border-color: #84CC16;
+  background: #E7F5D0;
+}
+
+.fm-form .cl-checkbox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.fm-form .cl-checkbox input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: #65A30D;
+}
+
+.cl-skill-option > input {
+  margin-top: 15px;
+  background: #FFFFFF;
+}
+
+.dashboard-status.open {
+  background: #E7F5D0;
+  color: #4D7C0F;
+}
+
+/* CLIENT CONTENT */
+
+.cl-toolbar .fm-primary-btn {
+  white-space: nowrap;
+}
+
+.dashboard-panel-heading > a {
+  color: #4D7C0F;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.proposal-card h3 {
+  color: #172512;
+  margin-bottom: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .cl-skill-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cl-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .cl-toolbar .fm-primary-btn {
+    width: 100%;
+  }
+
+  .cl-list-row strong {
+    flex-basis: 100%;
+  }
+
+}
